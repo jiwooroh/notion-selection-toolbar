@@ -422,64 +422,253 @@ body.theme-dark {
    body.theme-dark's Notion values; the dark block (0,2,1) outranks both.
    Keep in sync with APPLE_COLORS in colors.ts. */
 body.nst-scheme-apple {
-	--nst-fg-gray: #9898A0;
-	--nst-fg-gray-bold: #9898A0;
-	--nst-fg-brown: #B38C65;
-	--nst-fg-brown-bold: #B38C65;
-	--nst-fg-orange: #F09343;
-	--nst-fg-orange-bold: #F09343;
-	--nst-fg-yellow: #F4C242;
-	--nst-fg-yellow-bold: #F4C242;
-	--nst-fg-green: #30CF6A;
-	--nst-fg-green-bold: #30CF6A;
-	--nst-fg-blue: #3869F0;
-	--nst-fg-blue-bold: #3869F0;
-	--nst-fg-purple: #BB3ED9;
-	--nst-fg-purple-bold: #BB3ED9;
-	--nst-fg-pink: #ED358E;
-	--nst-fg-pink-bold: #ED358E;
-	--nst-fg-red: #DE2E21;
-	--nst-fg-red-bold: #DE2E21;
+	--nst-fg-gray: #A0A0A0;
+	--nst-fg-gray-bold: #A0A0A0;
+	--nst-fg-brown: #795749;
+	--nst-fg-brown-bold: #795749;
+	--nst-fg-orange: #EA7701;
+	--nst-fg-orange-bold: #EA7701;
+	--nst-fg-yellow: #F6C94E;
+	--nst-fg-yellow-bold: #F6C94E;
+	--nst-fg-green: #0BB74E;
+	--nst-fg-green-bold: #0BB74E;
+	--nst-fg-blue: #007AFF;
+	--nst-fg-blue-bold: #007AFF;
+	--nst-fg-purple: #7952F1;
+	--nst-fg-purple-bold: #7952F1;
+	--nst-fg-pink: #EC1F66;
+	--nst-fg-pink-bold: #EC1F66;
+	--nst-fg-red: #E93245;
+	--nst-fg-red-bold: #E93245;
 
-	--nst-hl-gray: #9898A026;
-	--nst-hl-brown: #B38C6526;
-	--nst-hl-orange: #F0934326;
-	--nst-hl-yellow: #F4C24233;
-	--nst-hl-green: #30CF6A26;
-	--nst-hl-blue: #3869F026;
-	--nst-hl-purple: #BB3ED926;
-	--nst-hl-pink: #ED358E26;
-	--nst-hl-red: #DE2E2126;
+	--nst-hl-gray: #F0F0F0;
+	--nst-hl-brown: #E7E0DE;
+	--nst-hl-orange: #FEE8D4;
+	--nst-hl-yellow: #FDF4DC;
+	--nst-hl-green: #D4F0DB;
+	--nst-hl-blue: #D9EBFF;
+	--nst-hl-purple: #E7E1FA;
+	--nst-hl-pink: #FBD9E4;
+	--nst-hl-red: #FCDADC;
 }
 body.nst-scheme-apple.theme-dark {
-	--nst-fg-gray: #A0A0A7;
-	--nst-fg-gray-bold: #A0A0A7;
-	--nst-fg-brown: #B8946F;
-	--nst-fg-brown-bold: #B8946F;
-	--nst-fg-orange: #F09748;
-	--nst-fg-orange-bold: #F09748;
-	--nst-fg-yellow: #F6CE55;
-	--nst-fg-yellow-bold: #F6CE55;
-	--nst-fg-green: #51DB84;
-	--nst-fg-green-bold: #51DB84;
-	--nst-fg-blue: #598BF8;
-	--nst-fg-blue-bold: #598BF8;
-	--nst-fg-purple: #CA43EA;
-	--nst-fg-purple-bold: #CA43EA;
-	--nst-fg-pink: #F75FA8;
-	--nst-fg-pink-bold: #F75FA8;
-	--nst-fg-red: #EC5F55;
-	--nst-fg-red-bold: #EC5F55;
+	--nst-fg-gray: #B3B3B3;
+	--nst-fg-gray-bold: #B3B3B3;
+	--nst-fg-brown: #94796D;
+	--nst-fg-brown-bold: #94796D;
+	--nst-fg-orange: #EE9234;
+	--nst-fg-orange-bold: #EE9234;
+	--nst-fg-yellow: #F8D471;
+	--nst-fg-yellow-bold: #F8D471;
+	--nst-fg-green: #3CC571;
+	--nst-fg-green-bold: #3CC571;
+	--nst-fg-blue: #3395FF;
+	--nst-fg-blue-bold: #3395FF;
+	--nst-fg-purple: #9475F4;
+	--nst-fg-purple-bold: #9475F4;
+	--nst-fg-pink: #F04C85;
+	--nst-fg-pink-bold: #F04C85;
+	--nst-fg-red: #ED5B6A;
+	--nst-fg-red-bold: #ED5B6A;
 
-	--nst-hl-gray: #A0A0A726;
-	--nst-hl-brown: #B8946F26;
-	--nst-hl-orange: #F0974826;
-	--nst-hl-yellow: #F6CE5526;
-	--nst-hl-green: #51DB8426;
-	--nst-hl-blue: #598BF826;
-	--nst-hl-purple: #CA43EA26;
-	--nst-hl-pink: #F75FA826;
-	--nst-hl-red: #EC5F5526;
+	--nst-hl-gray: #B3B3B326;
+	--nst-hl-brown: #94796D26;
+	--nst-hl-orange: #EE923426;
+	--nst-hl-yellow: #F8D47126;
+	--nst-hl-green: #3CC57126;
+	--nst-hl-blue: #3395FF26;
+	--nst-hl-purple: #9475F426;
+	--nst-hl-pink: #F04C8526;
+	--nst-hl-red: #ED5B6A26;
+}
+
+/* "Flexoki" color scheme — see the Apple block above for how these apply.
+   Keep in sync with FLEXOKI_COLORS in colors.ts. */
+body.nst-scheme-flexoki {
+	--nst-fg-gray: #6F6E69;
+	--nst-fg-gray-bold: #6F6E69;
+	--nst-fg-brown: #8B6A4F;
+	--nst-fg-brown-bold: #8B6A4F;
+	--nst-fg-orange: #BC5215;
+	--nst-fg-orange-bold: #BC5215;
+	--nst-fg-yellow: #AD8301;
+	--nst-fg-yellow-bold: #AD8301;
+	--nst-fg-green: #66800B;
+	--nst-fg-green-bold: #66800B;
+	--nst-fg-blue: #205EA6;
+	--nst-fg-blue-bold: #205EA6;
+	--nst-fg-purple: #5E409D;
+	--nst-fg-purple-bold: #5E409D;
+	--nst-fg-pink: #A02F6F;
+	--nst-fg-pink-bold: #A02F6F;
+	--nst-fg-red: #AF3029;
+	--nst-fg-red-bold: #AF3029;
+
+	--nst-hl-gray: #6F6E6926;
+	--nst-hl-brown: #8B6A4F26;
+	--nst-hl-orange: #BC521526;
+	--nst-hl-yellow: #AD830133;
+	--nst-hl-green: #66800B26;
+	--nst-hl-blue: #205EA626;
+	--nst-hl-purple: #5E409D26;
+	--nst-hl-pink: #A02F6F26;
+	--nst-hl-red: #AF302926;
+}
+body.nst-scheme-flexoki.theme-dark {
+	--nst-fg-gray: #878580;
+	--nst-fg-gray-bold: #878580;
+	--nst-fg-brown: #A88B6E;
+	--nst-fg-brown-bold: #A88B6E;
+	--nst-fg-orange: #DA702C;
+	--nst-fg-orange-bold: #DA702C;
+	--nst-fg-yellow: #D0A215;
+	--nst-fg-yellow-bold: #D0A215;
+	--nst-fg-green: #879A39;
+	--nst-fg-green-bold: #879A39;
+	--nst-fg-blue: #4385BE;
+	--nst-fg-blue-bold: #4385BE;
+	--nst-fg-purple: #8B7EC8;
+	--nst-fg-purple-bold: #8B7EC8;
+	--nst-fg-pink: #CE5D97;
+	--nst-fg-pink-bold: #CE5D97;
+	--nst-fg-red: #D14D41;
+	--nst-fg-red-bold: #D14D41;
+
+	--nst-hl-gray: #87858026;
+	--nst-hl-brown: #A88B6E26;
+	--nst-hl-orange: #DA702C26;
+	--nst-hl-yellow: #D0A21526;
+	--nst-hl-green: #879A3926;
+	--nst-hl-blue: #4385BE26;
+	--nst-hl-purple: #8B7EC826;
+	--nst-hl-pink: #CE5D9726;
+	--nst-hl-red: #D14D4126;
+}
+
+/* "Catppuccin" color scheme — see the Apple block above for how these apply.
+   Keep in sync with CATPPUCCIN_COLORS in colors.ts. */
+body.nst-scheme-catppuccin {
+	--nst-fg-gray: #7C7F93;
+	--nst-fg-gray-bold: #7C7F93;
+	--nst-fg-brown: #DC8A78;
+	--nst-fg-brown-bold: #DC8A78;
+	--nst-fg-orange: #FE640B;
+	--nst-fg-orange-bold: #FE640B;
+	--nst-fg-yellow: #DF8E1D;
+	--nst-fg-yellow-bold: #DF8E1D;
+	--nst-fg-green: #40A02B;
+	--nst-fg-green-bold: #40A02B;
+	--nst-fg-blue: #1E66F5;
+	--nst-fg-blue-bold: #1E66F5;
+	--nst-fg-purple: #8839EF;
+	--nst-fg-purple-bold: #8839EF;
+	--nst-fg-pink: #EA76CB;
+	--nst-fg-pink-bold: #EA76CB;
+	--nst-fg-red: #D20F39;
+	--nst-fg-red-bold: #D20F39;
+
+	--nst-hl-gray: #7C7F9326;
+	--nst-hl-brown: #DC8A7826;
+	--nst-hl-orange: #FE640B26;
+	--nst-hl-yellow: #DF8E1D33;
+	--nst-hl-green: #40A02B26;
+	--nst-hl-blue: #1E66F526;
+	--nst-hl-purple: #8839EF26;
+	--nst-hl-pink: #EA76CB26;
+	--nst-hl-red: #D20F3926;
+}
+body.nst-scheme-catppuccin.theme-dark {
+	--nst-fg-gray: #9399B2;
+	--nst-fg-gray-bold: #9399B2;
+	--nst-fg-brown: #F2CDCD;
+	--nst-fg-brown-bold: #F2CDCD;
+	--nst-fg-orange: #FAB387;
+	--nst-fg-orange-bold: #FAB387;
+	--nst-fg-yellow: #F9E2AF;
+	--nst-fg-yellow-bold: #F9E2AF;
+	--nst-fg-green: #A6E3A1;
+	--nst-fg-green-bold: #A6E3A1;
+	--nst-fg-blue: #89B4FA;
+	--nst-fg-blue-bold: #89B4FA;
+	--nst-fg-purple: #CBA6F7;
+	--nst-fg-purple-bold: #CBA6F7;
+	--nst-fg-pink: #F5C2E7;
+	--nst-fg-pink-bold: #F5C2E7;
+	--nst-fg-red: #F38BA8;
+	--nst-fg-red-bold: #F38BA8;
+
+	--nst-hl-gray: #9399B226;
+	--nst-hl-brown: #F2CDCD26;
+	--nst-hl-orange: #FAB38726;
+	--nst-hl-yellow: #F9E2AF26;
+	--nst-hl-green: #A6E3A126;
+	--nst-hl-blue: #89B4FA26;
+	--nst-hl-purple: #CBA6F726;
+	--nst-hl-pink: #F5C2E726;
+	--nst-hl-red: #F38BA826;
+}
+
+/* "Highlighter" color scheme — see the Apple block above for how these apply.
+   Keep in sync with HIGHLIGHTER_COLORS in colors.ts. */
+body.nst-scheme-highlighter {
+	--nst-fg-gray: #5F6368;
+	--nst-fg-gray-bold: #5F6368;
+	--nst-fg-brown: #795548;
+	--nst-fg-brown-bold: #795548;
+	--nst-fg-orange: #C25E00;
+	--nst-fg-orange-bold: #C25E00;
+	--nst-fg-yellow: #8D7300;
+	--nst-fg-yellow-bold: #8D7300;
+	--nst-fg-green: #2E7D32;
+	--nst-fg-green-bold: #2E7D32;
+	--nst-fg-blue: #0D63B5;
+	--nst-fg-blue-bold: #0D63B5;
+	--nst-fg-purple: #7B1FA2;
+	--nst-fg-purple-bold: #7B1FA2;
+	--nst-fg-pink: #C2185B;
+	--nst-fg-pink-bold: #C2185B;
+	--nst-fg-red: #C62828;
+	--nst-fg-red-bold: #C62828;
+
+	--nst-hl-gray: #E3E3E3;
+	--nst-hl-brown: #E9D6BE;
+	--nst-hl-orange: #FFD59E;
+	--nst-hl-yellow: #FFF59D;
+	--nst-hl-green: #C6F6D5;
+	--nst-hl-blue: #B3E5FC;
+	--nst-hl-purple: #E6C3F0;
+	--nst-hl-pink: #FFC1DA;
+	--nst-hl-red: #FFC4C0;
+}
+body.nst-scheme-highlighter.theme-dark {
+	--nst-fg-gray: #BDBDBD;
+	--nst-fg-gray-bold: #BDBDBD;
+	--nst-fg-brown: #D7B899;
+	--nst-fg-brown-bold: #D7B899;
+	--nst-fg-orange: #FFB36B;
+	--nst-fg-orange-bold: #FFB36B;
+	--nst-fg-yellow: #FFF176;
+	--nst-fg-yellow-bold: #FFF176;
+	--nst-fg-green: #9CF0B8;
+	--nst-fg-green-bold: #9CF0B8;
+	--nst-fg-blue: #8FD3FF;
+	--nst-fg-blue-bold: #8FD3FF;
+	--nst-fg-purple: #DDA8F0;
+	--nst-fg-purple-bold: #DDA8F0;
+	--nst-fg-pink: #FF9EC4;
+	--nst-fg-pink-bold: #FF9EC4;
+	--nst-fg-red: #FF9E97;
+	--nst-fg-red-bold: #FF9E97;
+
+	--nst-hl-gray: #4A4A4A;
+	--nst-hl-brown: #5A4636;
+	--nst-hl-orange: #6B4214;
+	--nst-hl-yellow: #5E5413;
+	--nst-hl-green: #1F5A36;
+	--nst-hl-blue: #1C4E6E;
+	--nst-hl-purple: #4E2A60;
+	--nst-hl-pink: #6A2645;
+	--nst-hl-red: #6B2A27;
 }
 
 .nst-fg-gray { color: var(--nst-fg-gray); }

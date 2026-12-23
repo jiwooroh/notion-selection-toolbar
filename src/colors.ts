@@ -29,27 +29,72 @@ export const NOTION_COLORS: ColorDef[] = [
 	{ id: "red", label: "Red", fg: "#C4554D", bg: "#FAECEC", fgDark: "#CF5D57", bgDark: "#4D302B", fgBold: "#C4554D", fgBoldDark: "#CF5D57" },
 ];
 
-/** Apple-style colors: text in the color itself, backgrounds as a translucent
- *  tint of it (15% alpha; light-mode yellow 20%). No
+/** Apple-style colors: text in the color itself; highlights as a solid pale
+ *  tint of it in light mode and a translucent one (15% alpha) in dark mode. No
  *  separate bold variant — bold text uses the same color. Mirrored by the
  *  `body.nst-scheme-apple` block in styles.css — keep the two in sync. */
 export const APPLE_COLORS: ColorDef[] = [
-	{ id: "gray", label: "Gray", fg: "#9898A0", bg: "#9898A026", fgDark: "#A0A0A7", bgDark: "#A0A0A726", fgBold: "#9898A0", fgBoldDark: "#A0A0A7" },
-	{ id: "brown", label: "Brown", fg: "#B38C65", bg: "#B38C6526", fgDark: "#B8946F", bgDark: "#B8946F26", fgBold: "#B38C65", fgBoldDark: "#B8946F" },
-	{ id: "orange", label: "Orange", fg: "#F09343", bg: "#F0934326", fgDark: "#F09748", bgDark: "#F0974826", fgBold: "#F09343", fgBoldDark: "#F09748" },
-	{ id: "yellow", label: "Yellow", fg: "#F4C242", bg: "#F4C24233", fgDark: "#F6CE55", bgDark: "#F6CE5526", fgBold: "#F4C242", fgBoldDark: "#F6CE55" },
-	{ id: "green", label: "Green", fg: "#30CF6A", bg: "#30CF6A26", fgDark: "#51DB84", bgDark: "#51DB8426", fgBold: "#30CF6A", fgBoldDark: "#51DB84" },
-	{ id: "blue", label: "Blue", fg: "#3869F0", bg: "#3869F026", fgDark: "#598BF8", bgDark: "#598BF826", fgBold: "#3869F0", fgBoldDark: "#598BF8" },
-	{ id: "purple", label: "Purple", fg: "#BB3ED9", bg: "#BB3ED926", fgDark: "#CA43EA", bgDark: "#CA43EA26", fgBold: "#BB3ED9", fgBoldDark: "#CA43EA" },
-	{ id: "pink", label: "Pink", fg: "#ED358E", bg: "#ED358E26", fgDark: "#F75FA8", bgDark: "#F75FA826", fgBold: "#ED358E", fgBoldDark: "#F75FA8" },
-	{ id: "red", label: "Red", fg: "#DE2E21", bg: "#DE2E2126", fgDark: "#EC5F55", bgDark: "#EC5F5526", fgBold: "#DE2E21", fgBoldDark: "#EC5F55" },
+	{ id: "gray", label: "Gray", fg: "#A0A0A0", bg: "#F0F0F0", fgDark: "#B3B3B3", bgDark: "#B3B3B326", fgBold: "#A0A0A0", fgBoldDark: "#B3B3B3" },
+	{ id: "brown", label: "Brown", fg: "#795749", bg: "#E7E0DE", fgDark: "#94796D", bgDark: "#94796D26", fgBold: "#795749", fgBoldDark: "#94796D" },
+	{ id: "orange", label: "Orange", fg: "#EA7701", bg: "#FEE8D4", fgDark: "#EE9234", bgDark: "#EE923426", fgBold: "#EA7701", fgBoldDark: "#EE9234" },
+	{ id: "yellow", label: "Yellow", fg: "#F6C94E", bg: "#FDF4DC", fgDark: "#F8D471", bgDark: "#F8D47126", fgBold: "#F6C94E", fgBoldDark: "#F8D471" },
+	{ id: "green", label: "Green", fg: "#0BB74E", bg: "#D4F0DB", fgDark: "#3CC571", bgDark: "#3CC57126", fgBold: "#0BB74E", fgBoldDark: "#3CC571" },
+	{ id: "blue", label: "Blue", fg: "#007AFF", bg: "#D9EBFF", fgDark: "#3395FF", bgDark: "#3395FF26", fgBold: "#007AFF", fgBoldDark: "#3395FF" },
+	{ id: "purple", label: "Purple", fg: "#7952F1", bg: "#E7E1FA", fgDark: "#9475F4", bgDark: "#9475F426", fgBold: "#7952F1", fgBoldDark: "#9475F4" },
+	{ id: "pink", label: "Pink", fg: "#EC1F66", bg: "#FBD9E4", fgDark: "#F04C85", bgDark: "#F04C8526", fgBold: "#EC1F66", fgBoldDark: "#F04C85" },
+	{ id: "red", label: "Red", fg: "#E93245", bg: "#FCDADC", fgDark: "#ED5B6A", bgDark: "#ED5B6A26", fgBold: "#E93245", fgBoldDark: "#ED5B6A" },
 ];
 
-export type ColorScheme = "notion" | "apple";
+/** Steph Ango's Flexoki palette (MIT): muted, ink-on-paper colors. Brown is added to match. Backgrounds are a translucent tint of the text color (15%; light-mode yellow 20%). Bold text uses the same color.
+ *  Mirrored by the `body.nst-scheme-flexoki` block in styles.css — keep the two in sync. */
+export const FLEXOKI_COLORS: ColorDef[] = [
+	{ id: "gray", label: "Gray", fg: "#6F6E69", bg: "#6F6E6926", fgDark: "#878580", bgDark: "#87858026", fgBold: "#6F6E69", fgBoldDark: "#878580" },
+	{ id: "brown", label: "Brown", fg: "#8B6A4F", bg: "#8B6A4F26", fgDark: "#A88B6E", bgDark: "#A88B6E26", fgBold: "#8B6A4F", fgBoldDark: "#A88B6E" },
+	{ id: "orange", label: "Orange", fg: "#BC5215", bg: "#BC521526", fgDark: "#DA702C", bgDark: "#DA702C26", fgBold: "#BC5215", fgBoldDark: "#DA702C" },
+	{ id: "yellow", label: "Yellow", fg: "#AD8301", bg: "#AD830133", fgDark: "#D0A215", bgDark: "#D0A21526", fgBold: "#AD8301", fgBoldDark: "#D0A215" },
+	{ id: "green", label: "Green", fg: "#66800B", bg: "#66800B26", fgDark: "#879A39", bgDark: "#879A3926", fgBold: "#66800B", fgBoldDark: "#879A39" },
+	{ id: "blue", label: "Blue", fg: "#205EA6", bg: "#205EA626", fgDark: "#4385BE", bgDark: "#4385BE26", fgBold: "#205EA6", fgBoldDark: "#4385BE" },
+	{ id: "purple", label: "Purple", fg: "#5E409D", bg: "#5E409D26", fgDark: "#8B7EC8", bgDark: "#8B7EC826", fgBold: "#5E409D", fgBoldDark: "#8B7EC8" },
+	{ id: "pink", label: "Pink", fg: "#A02F6F", bg: "#A02F6F26", fgDark: "#CE5D97", bgDark: "#CE5D9726", fgBold: "#A02F6F", fgBoldDark: "#CE5D97" },
+	{ id: "red", label: "Red", fg: "#AF3029", bg: "#AF302926", fgDark: "#D14D41", bgDark: "#D14D4126", fgBold: "#AF3029", fgBoldDark: "#D14D41" },
+];
+
+/** Catppuccin's Latte (light) and Mocha (dark) palettes (MIT): soft pastels. Brown uses Rosewater/Flamingo. Backgrounds are a translucent tint of the text color (15%; light-mode yellow 20%). Bold text uses the same color.
+ *  Mirrored by the `body.nst-scheme-catppuccin` block in styles.css — keep the two in sync. */
+export const CATPPUCCIN_COLORS: ColorDef[] = [
+	{ id: "gray", label: "Gray", fg: "#7C7F93", bg: "#7C7F9326", fgDark: "#9399B2", bgDark: "#9399B226", fgBold: "#7C7F93", fgBoldDark: "#9399B2" },
+	{ id: "brown", label: "Brown", fg: "#DC8A78", bg: "#DC8A7826", fgDark: "#F2CDCD", bgDark: "#F2CDCD26", fgBold: "#DC8A78", fgBoldDark: "#F2CDCD" },
+	{ id: "orange", label: "Orange", fg: "#FE640B", bg: "#FE640B26", fgDark: "#FAB387", bgDark: "#FAB38726", fgBold: "#FE640B", fgBoldDark: "#FAB387" },
+	{ id: "yellow", label: "Yellow", fg: "#DF8E1D", bg: "#DF8E1D33", fgDark: "#F9E2AF", bgDark: "#F9E2AF26", fgBold: "#DF8E1D", fgBoldDark: "#F9E2AF" },
+	{ id: "green", label: "Green", fg: "#40A02B", bg: "#40A02B26", fgDark: "#A6E3A1", bgDark: "#A6E3A126", fgBold: "#40A02B", fgBoldDark: "#A6E3A1" },
+	{ id: "blue", label: "Blue", fg: "#1E66F5", bg: "#1E66F526", fgDark: "#89B4FA", bgDark: "#89B4FA26", fgBold: "#1E66F5", fgBoldDark: "#89B4FA" },
+	{ id: "purple", label: "Purple", fg: "#8839EF", bg: "#8839EF26", fgDark: "#CBA6F7", bgDark: "#CBA6F726", fgBold: "#8839EF", fgBoldDark: "#CBA6F7" },
+	{ id: "pink", label: "Pink", fg: "#EA76CB", bg: "#EA76CB26", fgDark: "#F5C2E7", bgDark: "#F5C2E726", fgBold: "#EA76CB", fgBoldDark: "#F5C2E7" },
+	{ id: "red", label: "Red", fg: "#D20F39", bg: "#D20F3926", fgDark: "#F38BA8", bgDark: "#F38BA826", fgBold: "#D20F39", fgBoldDark: "#F38BA8" },
+];
+
+/** Highlighter-pen colors: bright, opaque backgrounds with darker text in light mode, deep backgrounds with bright text in dark mode. Bold text uses the same color.
+ *  Mirrored by the `body.nst-scheme-highlighter` block in styles.css — keep the two in sync. */
+export const HIGHLIGHTER_COLORS: ColorDef[] = [
+	{ id: "gray", label: "Gray", fg: "#5F6368", bg: "#E3E3E3", fgDark: "#BDBDBD", bgDark: "#4A4A4A", fgBold: "#5F6368", fgBoldDark: "#BDBDBD" },
+	{ id: "brown", label: "Brown", fg: "#795548", bg: "#E9D6BE", fgDark: "#D7B899", bgDark: "#5A4636", fgBold: "#795548", fgBoldDark: "#D7B899" },
+	{ id: "orange", label: "Orange", fg: "#C25E00", bg: "#FFD59E", fgDark: "#FFB36B", bgDark: "#6B4214", fgBold: "#C25E00", fgBoldDark: "#FFB36B" },
+	{ id: "yellow", label: "Yellow", fg: "#8D7300", bg: "#FFF59D", fgDark: "#FFF176", bgDark: "#5E5413", fgBold: "#8D7300", fgBoldDark: "#FFF176" },
+	{ id: "green", label: "Green", fg: "#2E7D32", bg: "#C6F6D5", fgDark: "#9CF0B8", bgDark: "#1F5A36", fgBold: "#2E7D32", fgBoldDark: "#9CF0B8" },
+	{ id: "blue", label: "Blue", fg: "#0D63B5", bg: "#B3E5FC", fgDark: "#8FD3FF", bgDark: "#1C4E6E", fgBold: "#0D63B5", fgBoldDark: "#8FD3FF" },
+	{ id: "purple", label: "Purple", fg: "#7B1FA2", bg: "#E6C3F0", fgDark: "#DDA8F0", bgDark: "#4E2A60", fgBold: "#7B1FA2", fgBoldDark: "#DDA8F0" },
+	{ id: "pink", label: "Pink", fg: "#C2185B", bg: "#FFC1DA", fgDark: "#FF9EC4", bgDark: "#6A2645", fgBold: "#C2185B", fgBoldDark: "#FF9EC4" },
+	{ id: "red", label: "Red", fg: "#C62828", bg: "#FFC4C0", fgDark: "#FF9E97", bgDark: "#6B2A27", fgBold: "#C62828", fgBoldDark: "#FF9E97" },
+];
+
+export type ColorScheme = "notion" | "apple" | "flexoki" | "catppuccin" | "highlighter";
 
 export const COLOR_SCHEMES: { id: ColorScheme; label: string; colors: ColorDef[] }[] = [
 	{ id: "notion", label: "Notion", colors: NOTION_COLORS },
 	{ id: "apple", label: "Apple", colors: APPLE_COLORS },
+	{ id: "flexoki", label: "Flexoki", colors: FLEXOKI_COLORS },
+	{ id: "catppuccin", label: "Catppuccin", colors: CATPPUCCIN_COLORS },
+	{ id: "highlighter", label: "Highlighter", colors: HIGHLIGHTER_COLORS },
 ];
 
 /** The colors of a scheme (Notion if the id is unknown, e.g. from a newer version). */

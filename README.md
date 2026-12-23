@@ -69,7 +69,7 @@ Colors follow your theme: applied colors switch automatically between light and 
 
 In the Notion scheme, bold colored text uses a slightly deeper bold variant of its color. Bold, italic, strikethrough and code applied to colored or highlighted text are written inside the color tag as HTML (e.g. `<span class="nst-fg-red"><strong>text</strong></span>`) so they render in Live Preview as well as Reading view. Obsidian's own **Cmd/Ctrl + B** and **Cmd/Ctrl + I** do the same when the selection is colored or highlighted text.
 
-There are two color schemes, chosen under **Settings → Color scheme**. Switching recolors colors already in your notes; the notes themselves don't change.
+There are five color schemes, chosen under **Settings → Color scheme**. Switching recolors colors already in your notes; the notes themselves don't change.
 
 <img src="images/color-schemes.png" alt="Notion and Apple color schemes in light and dark mode">
 
@@ -87,19 +87,61 @@ There are two color schemes, chosen under **Settings → Color scheme**. Switchi
 | Pink | `#B75D8F` | `#B35488` | `#F8F1F5` | `#B85A8C` | `#C25F94` | `#492E3B` |
 | Red | `#C4554D` | `#C4554D` | `#FAECEC` | `#CF5D57` | `#CF5D57` | `#4D302B` |
 
-**Apple** (backgrounds are a translucent tint of the text color, and bold text uses the same color):
+**Apple** (highlights are a pale tint of the text color, solid in light mode and translucent in dark mode; bold text uses the same color):
 
 | Color | Text (light) | Background (light) | Text (dark) | Background (dark) |
 | --- | --- | --- | --- | --- |
-| Gray | `#9898A0` | `#9898A026` | `#A0A0A7` | `#A0A0A726` |
-| Brown | `#B38C65` | `#B38C6526` | `#B8946F` | `#B8946F26` |
-| Orange | `#F09343` | `#F0934326` | `#F09748` | `#F0974826` |
-| Yellow | `#F4C242` | `#F4C24233` | `#F6CE55` | `#F6CE5526` |
-| Green | `#30CF6A` | `#30CF6A26` | `#51DB84` | `#51DB8426` |
-| Blue | `#3869F0` | `#3869F026` | `#598BF8` | `#598BF826` |
-| Purple | `#BB3ED9` | `#BB3ED926` | `#CA43EA` | `#CA43EA26` |
-| Pink | `#ED358E` | `#ED358E26` | `#F75FA8` | `#F75FA826` |
-| Red | `#DE2E21` | `#DE2E2126` | `#EC5F55` | `#EC5F5526` |
+| Gray | `#A0A0A0` | `#F0F0F0` | `#B3B3B3` | `#B3B3B326` |
+| Brown | `#795749` | `#E7E0DE` | `#94796D` | `#94796D26` |
+| Orange | `#EA7701` | `#FEE8D4` | `#EE9234` | `#EE923426` |
+| Yellow | `#F6C94E` | `#FDF4DC` | `#F8D471` | `#F8D47126` |
+| Green | `#0BB74E` | `#D4F0DB` | `#3CC571` | `#3CC57126` |
+| Blue | `#007AFF` | `#D9EBFF` | `#3395FF` | `#3395FF26` |
+| Purple | `#7952F1` | `#E7E1FA` | `#9475F4` | `#9475F426` |
+| Pink | `#EC1F66` | `#FBD9E4` | `#F04C85` | `#F04C8526` |
+| Red | `#E93245` | `#FCDADC` | `#ED5B6A` | `#ED5B6A26` |
+
+**Flexoki** (Steph Ango's Flexoki palette (MIT): muted, ink-on-paper colors. Brown is added to match):
+
+| Color | Text (light) | Background (light) | Text (dark) | Background (dark) |
+| --- | --- | --- | --- | --- |
+| Gray | `#6F6E69` | `#6F6E6926` | `#878580` | `#87858026` |
+| Brown | `#8B6A4F` | `#8B6A4F26` | `#A88B6E` | `#A88B6E26` |
+| Orange | `#BC5215` | `#BC521526` | `#DA702C` | `#DA702C26` |
+| Yellow | `#AD8301` | `#AD830133` | `#D0A215` | `#D0A21526` |
+| Green | `#66800B` | `#66800B26` | `#879A39` | `#879A3926` |
+| Blue | `#205EA6` | `#205EA626` | `#4385BE` | `#4385BE26` |
+| Purple | `#5E409D` | `#5E409D26` | `#8B7EC8` | `#8B7EC826` |
+| Pink | `#A02F6F` | `#A02F6F26` | `#CE5D97` | `#CE5D9726` |
+| Red | `#AF3029` | `#AF302926` | `#D14D41` | `#D14D4126` |
+
+**Catppuccin** (Catppuccin's Latte (light) and Mocha (dark) palettes (MIT): soft pastels. Brown uses Rosewater/Flamingo):
+
+| Color | Text (light) | Background (light) | Text (dark) | Background (dark) |
+| --- | --- | --- | --- | --- |
+| Gray | `#7C7F93` | `#7C7F9326` | `#9399B2` | `#9399B226` |
+| Brown | `#DC8A78` | `#DC8A7826` | `#F2CDCD` | `#F2CDCD26` |
+| Orange | `#FE640B` | `#FE640B26` | `#FAB387` | `#FAB38726` |
+| Yellow | `#DF8E1D` | `#DF8E1D33` | `#F9E2AF` | `#F9E2AF26` |
+| Green | `#40A02B` | `#40A02B26` | `#A6E3A1` | `#A6E3A126` |
+| Blue | `#1E66F5` | `#1E66F526` | `#89B4FA` | `#89B4FA26` |
+| Purple | `#8839EF` | `#8839EF26` | `#CBA6F7` | `#CBA6F726` |
+| Pink | `#EA76CB` | `#EA76CB26` | `#F5C2E7` | `#F5C2E726` |
+| Red | `#D20F39` | `#D20F3926` | `#F38BA8` | `#F38BA826` |
+
+**Highlighter** (Highlighter-pen colors: bright, opaque backgrounds with darker text in light mode, deep backgrounds with bright text in dark mode):
+
+| Color | Text (light) | Background (light) | Text (dark) | Background (dark) |
+| --- | --- | --- | --- | --- |
+| Gray | `#5F6368` | `#E3E3E3` | `#BDBDBD` | `#4A4A4A` |
+| Brown | `#795548` | `#E9D6BE` | `#D7B899` | `#5A4636` |
+| Orange | `#C25E00` | `#FFD59E` | `#FFB36B` | `#6B4214` |
+| Yellow | `#8D7300` | `#FFF59D` | `#FFF176` | `#5E5413` |
+| Green | `#2E7D32` | `#C6F6D5` | `#9CF0B8` | `#1F5A36` |
+| Blue | `#0D63B5` | `#B3E5FC` | `#8FD3FF` | `#1C4E6E` |
+| Purple | `#7B1FA2` | `#E6C3F0` | `#DDA8F0` | `#4E2A60` |
+| Pink | `#C2185B` | `#FFC1DA` | `#FF9EC4` | `#6A2645` |
+| Red | `#C62828` | `#FFC4C0` | `#FF9E97` | `#6B2A27` |
 
 Each color can be customized in settings (see below) by its text color; its highlight is generated to match, and customized colors override the scheme's.
 
@@ -137,7 +179,7 @@ Go to **Settings → Notion Selection Toolbar**:
 
 <img src="images/settings.png" alt="Settings" width="600">
 
-- **Color scheme**: **Notion** or **Apple** palette for text and highlight colors (see [Colors](#colors)).
+- **Color scheme**: **Notion**, **Apple**, **Flexoki**, **Catppuccin** or **Highlighter** palette for text and highlight colors (see [Colors](#colors)).
 - **Light / Dark theme colors**: change each color's text color, separately for light and dark mode. The matching highlight (background) is generated from it automatically, and a preview shows the text on its highlight. Use the ↺ button to go back to the scheme's color. Colors already in your notes update immediately.
 - **Comment style**: what the Comment button does. **Automatic** (default) uses Notion-style Comments when it's enabled and native `%%` comments otherwise. You can also pick one of the two to always use.
 - **Custom toolbar button**
