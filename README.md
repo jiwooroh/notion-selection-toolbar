@@ -71,7 +71,7 @@ In the Notion scheme, bold colored text uses a slightly deeper bold variant of i
 
 There are five color schemes, chosen under **Settings → Color scheme**. Switching recolors colors already in your notes; the notes themselves don't change.
 
-<img src="images/color-schemes.png" alt="Notion and Apple color schemes in light and dark mode">
+<img src="images/color-schemes.png" alt="Notion, Apple, Flexoki, Catppuccin and Highlighter color schemes in light and dark mode">
 
 **Notion** (default):
 
